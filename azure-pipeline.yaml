@@ -1,0 +1,11 @@
+pool:
+  name: mi-selfhost
+
+steps:
+- task: AzureCLI@2
+  inputs:
+    azureSubscription: 'azure-dev-mi-connection'
+    scriptType: 'bash'
+    scriptLocation: 'inlineScript'
+    inlineScript: |
+      az account show
